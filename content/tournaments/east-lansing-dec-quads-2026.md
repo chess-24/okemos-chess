@@ -37,8 +37,7 @@ To activate/reactivate USCF membership at a discount, please follow the instruct
 - Scheduled Time: Runs from 10:15 AM - approximately 5:30 PM ET (Round 1 at 10:15 AM, Lunch Break, Round 2 at 1:00 PM, Round 3 at 3:00 PM).
 - Location: [East Lansing Public Library - 950 Abbot Rd, East Lansing, MI 48823](https://maps.app.goo.gl/Qo6N48RPqqG8MSEs5)
 - Prizes: The winner of each section receives $50. If multiple players tie for first place within a section, the $50 prize is split evenly among those players.
-- Format: Round-robin, all players play 3 rounds, one small swiss of 6 possible.
-- Ratings: We will take official USCF ratings on the evening of December 24th to determine sections and player ratings. If no such ratings are available, we will use provisional ratings. If that is unavailable, the player is considered unrated for the purposes of prizes.
+- Format: Round-robin sections of 4 by rating, all players play 3 rounds, one small swiss of 6 possible.
 - Rating mode: USCF regular rated.
 - Time control: Game 60 with 5-second increment (G/60; +5).
 - Please bring: chess clock, pen, and chess set.
