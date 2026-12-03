@@ -34,13 +34,13 @@ To activate/reactivate USCF membership at a discount, please follow the instruct
 - Refunds: If you wish to refund your registration, please email okemoschess24@gmail.com with a refund request, using your registration email, prior to the registration deadline (Thursday, December 31, 10 PM EST).
 - Logistics: Fill out and follow the instructions in the registration form. Then, pay the tournament entry fee via Cash App.
 - Date: Saturday, January 2, 2027.
-- Scheduled Time: Runs from 10:15 AM - approximately 5:30 PM ET (Round 1 at 10:15 AM, Lunch Break, Round 2 at 2:00 PM).
+- Scheduled Time: Runs from 10:15 AM - approximately 5:30 PM ET (Round 1 at 10:15 AM, lunch, round 2 at 2:00 PM).
 - Location: [East Lansing Public Library - 950 Abbot Rd, East Lansing, MI 48823](https://maps.app.goo.gl/Qo6N48RPqqG8MSEs5)
 - Prizes: The winner of each section receives $50. If multiple players tie for first place within a section, the $50 prize is split evenly among those players.
-- Format: 2-SS, everyone plays 2 rounds, players organized into sections of 4 (with on section of 6 possible)
+- Format: 2-SS, everyone plays 2 rounds, players organized into sections of 4 (with one section of 6 possible)
 - Ratings: We will take official USCF ratings on the evening of December 31st to determine sections and player ratings. If no such ratings are available, we will use provisional ratings. If that is unavailable, the player is considered unrated for the purposes of prizes.
 - Rating mode: USCF regular rated.
-- Time control: Game 90 with 5-second increment (G/90 +5).
+- Time control: Game 90 with 5-second increment (G/90; +5).
 - Colors: Due to the 2-round format, players are not guaranteed one game with each color.
 - Please bring: chess clock, pen, and chess set.
 
