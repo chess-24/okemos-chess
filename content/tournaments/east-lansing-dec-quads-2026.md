@@ -48,7 +48,11 @@ Last updated: Dec. 3, 2026, 7:00 PM ET
 
 | Name                        | USCF Rating |
 | :-------------------------- | ----------: |
+| Levi A.                     |       2019  |
 | Zuo Hs.                     |       1927  |
-| Ramesh K. (payment pending) |       1375  | 
+| Pappas, A.                  |       1633  |
+| Ramesh K.                   |       1375  | 
 | Zuo Hw.                     |        561  |
-| Yuki R. (membership pending)|        new  |
+| Cionca C. (pending payment) |        584  |   
+| Heimann N. (pending payment)|        new  |
+| Yuki R. (pending membership)|        new  |
