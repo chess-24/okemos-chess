@@ -44,7 +44,7 @@ To activate/reactivate USCF membership at a discount, please follow the instruct
 
 ## Registered Players
 
-Last updated: Dec. 3, 2026, 7:00 PM ET
+Last updated: Dec. 22, 2026, 9:00 PM ET
 
 | Name                        | USCF Rating |
 | :-------------------------- | ----------: |
