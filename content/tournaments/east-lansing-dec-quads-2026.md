@@ -56,5 +56,5 @@ Last updated: Dec. 23, 2026, 11:00 PM ET
 | Ramesh K.                   |       1375  | 
 | Zuo Hw.                     |        561  |
 | Cionca C. (pending payment) |        584  |   
-| Heimann N. (pending payment)|        new  |
+| Heimann N.                  |        new  |
 | Yuki R.                     |        new  |
