@@ -50,6 +50,6 @@ Last updated: Dec. 3, 2027, 10:00 PM ET
 | Name                        | USCF Rating |
 | :-------------------------- | ----------: |
 | Zuo Hs.                     |       1927  |
-| Ramesh K. (payment pending) |       1375  | 
+| Ramesh K.                   |       1375  | 
 | Zuo Hw.                     |        561  |
-| Yuki R. (membership pending)|        new  |
+| Yuki R.                     |        new  |
