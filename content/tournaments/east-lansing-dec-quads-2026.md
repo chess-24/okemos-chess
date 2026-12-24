@@ -57,4 +57,4 @@ Last updated: Dec. 23, 2026, 11:00 PM ET
 | Zuo Hw.                     |        561  |
 | Cionca C. (pending payment) |        584  |   
 | Heimann N. (pending payment)|        new  |
-| Yuki R. (pending membership)|        new  |
+| Yuki R.                     |        new  |
