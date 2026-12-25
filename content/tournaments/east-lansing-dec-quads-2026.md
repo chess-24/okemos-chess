@@ -55,6 +55,6 @@ Last updated: Dec. 24, 2026, 10:00 PM ET
 | Casey, N.                   |       1749  |
 | Pappas, A.                  |       1633  |
 | Zuo Hw.                     |        561  |
-| Cionca C. (pending payment) |        584  |   
+| Cionca C.                   |        584  |   
 | Heimann N.                  |        new  |
 | Yuki R.                     |        new  |
