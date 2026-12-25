@@ -50,7 +50,7 @@ Last updated: Dec. 25, 2026, 8:00 PM ET
 | :-------------------------- | ----------: |
 | Nam H.                      |       2236  |
 | Levi A.                     |       2019  |
-| Gabbara F. (pending payment)|       2000  |
+| Gabbara F.                  |       2000  |
 | Zuo Hs.                     |       1927  |
 | Curran S.                   |       1815  |
 | Casey, N.                   |       1749  |
