@@ -44,7 +44,7 @@ To activate/reactivate USCF membership at a discount, please follow the instruct
 
 ## Registered Players
 
-Last updated: Dec. 23, 2026, 11:00 PM ET
+Last updated: Dec. 24, 2026, 10:00 PM ET
 
 | Name                        | USCF Rating |
 | :-------------------------- | ----------: |
@@ -52,8 +52,8 @@ Last updated: Dec. 23, 2026, 11:00 PM ET
 | Levi A.                     |       2019  |
 | Zuo Hs.                     |       1927  |
 | Curran S.                   |       1815  |
+| Casey, N.                   |       1749  |
 | Pappas, A.                  |       1633  |
-| Ramesh K.                   |       1375  | 
 | Zuo Hw.                     |        561  |
 | Cionca C. (pending payment) |        584  |   
 | Heimann N.                  |        new  |
