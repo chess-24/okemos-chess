@@ -1,6 +1,6 @@
 +++
 title = 'East Lansing Small Swiss, January 2, 2027'
-date = 2026-12-02T00:00:00-05:00
+date = 2026-12-26T00:00:00-05:00
 draft = false
 +++
 
