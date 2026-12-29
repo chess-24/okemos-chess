@@ -45,11 +45,11 @@ To activate/reactivate USCF membership at a discount, please follow the instruct
 
 ## Registered Players
 
-Last updated: Dec. 29, 2027, 11:00 PM ET
+Last updated: Dec. 29, 2026, 1:00 PM ET
 
 | Name                        | USCF Rating |
 | :-------------------------- | ----------: |
-| Gabbara, F.                 |       2000  |
+| Gabbara F.                 |       2000  |
 | Zuo Hs.                     |       1927  |
 | Yan G.                      |       1668  |
 | Ramesh K.                   |       1375  | 
