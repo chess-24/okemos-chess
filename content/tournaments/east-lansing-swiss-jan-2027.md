@@ -53,4 +53,5 @@ Last updated: Dec. 25, 2027, 8:00 PM ET
 | Zuo Hs.                     |       1927  |
 | Ramesh K.                   |       1375  | 
 | Beha R.                     |        361  |
+| McCann K.                   |        new  |
 | Yuki R.                     |        new  |
