@@ -51,6 +51,7 @@ Last updated: Dec. 29, 2027, 11:00 PM ET
 | :-------------------------- | ----------: |
 | Gabbara, F.                 |       2000  |
 | Zuo Hs.                     |       1927  |
+| Yan G.                      |       1668  |
 | Ramesh K.                   |       1375  | 
 | Beha R.                     |        361  |
 | McCann K.                   |        new  |
