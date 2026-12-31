@@ -49,6 +49,7 @@ Last updated: Dec. 30, 2026, 1:00 PM ET
 
 | Name                        | USCF Rating |
 | :-------------------------- | ----------: |
+| Yassine W.                  |       2018  |
 | Gabbara F.                  |       2000  |
 | Zuo Hs.                     |       1927  |
 | Yan G.                      |       1668  |
