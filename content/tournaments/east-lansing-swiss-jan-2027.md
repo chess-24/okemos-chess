@@ -53,7 +53,9 @@ Last updated: Dec. 30, 2026, 1:00 PM ET
 | Zuo Hs.                     |       1927  |
 | Yan G.                      |       1668  |
 | Ramesh K.                   |       1375  |
+| Vedant Y.                   |       1196  |
 | Guo A.                      |        672  |
 | Beha R.                     |        361  |
 | McCann K.                   |        new  |
+| McMichael O.                |        new  |
 | Yuki R.                     |        new  |
