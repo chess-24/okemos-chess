@@ -11,10 +11,7 @@ The registration deadline is **Thursday, December 31, 10 PM EST.**
 To play, you must register and pay online before the deadline because sections and pairings are organized prior to tournament start.
 
 ### Standard Entry
-
-The standard early entry is 25 (29 after December 27th) dollars for *active* United States Chess Federation (USCF) members.
-
-**[Registration Form](https://forms.gle/kn9XGJPqssiQ3MNGA)**
+Registration is closed.
 
 ### Bundle Entry
 
@@ -45,7 +42,7 @@ To activate/reactivate USCF membership at a discount, please follow the instruct
 
 ## Registered Players
 
-Last updated: Dec. 30, 2026, 1:00 PM ET
+Last updated: Dec. 31, 2026, 10:00 PM ET
 
 | Name                        | USCF Rating |
 | :-------------------------- | ----------: |
@@ -57,6 +54,7 @@ Last updated: Dec. 30, 2026, 1:00 PM ET
 | Vedant Y.                   |       1196  |
 | Guo A.                      |        672  |
 | Beha R.                     |        361  |
+| Yan S.                      |        102  |          
 | McCann K.                   |        new  |
 | McMichael O.                |        new  |
 | Yuki R.                     |        new  |
